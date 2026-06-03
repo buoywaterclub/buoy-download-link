@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Download Buoy Water Club</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <script>
+      const appStoreUrl =
+        "https://apps.apple.com/us/app/buoy-water-club/id6747190232";
+
+      const googlePlayUrl =
+        "https://play.google.com/store/apps/details?id=com.joyride.buoywaterclub&hl=en_US";
+
+      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+      const isIOS =
+        /iPad|iPhone|iPod/.test(userAgent) ||
+        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+      const isAndroid = /Android/i.test(userAgent);
+
+      if (isIOS) {
+        window.location.replace(appStoreUrl);
+      } else if (isAndroid) {
+        window.location.replace(googlePlayUrl);
+      }
+    </script>
+  </head>
+
+  <body>
+    <h1>Download Buoy Water Club</h1>
+
+    <p>
+      <a href="https://apps.apple.com/us/app/buoy-water-club/id6747190232">
+        Download on the App Store
+      </a>
+    </p>
+
+    <p>
+      <a href="https://play.google.com/store/apps/details?id=com.joyride.buoywaterclub&hl=en_US">
+        Get it on Google Play
+      </a>
+    </p>
+  </body>
+</html>
